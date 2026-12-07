@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.4] - 2026-12-07
+
+### Changed
+
+- Bump optional nippy to 3.10.1.
+
 ## [3.0.3] - 2026-11-16
 
 ### Changed

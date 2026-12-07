@@ -21,13 +21,13 @@ Inet.data is available on Clojars.
 Leiningen (`project.clj`):
 
 ```clj
-[net.clojars.savya/inet.data "3.0.3"]
+[net.clojars.savya/inet.data "3.0.4"]
 ```
 
 Clojure CLI (`deps.edn`):
 
 ```clj
-net.clojars.savya/inet.data {:mvn/version "3.0.3"}
+net.clojars.savya/inet.data {:mvn/version "3.0.4"}
 ```
 
 ## Building
